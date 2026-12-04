@@ -1,0 +1,6 @@
+{
+  "name": "Khmerican Embassy — Member Portal",
+  "description": "A mobile-first editorial member portal for Khmer and American heritage, featuring archival galleries, historical chronicles, cultural gatherings, and digital member credentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
