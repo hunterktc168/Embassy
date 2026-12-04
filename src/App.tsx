@@ -49,7 +49,7 @@ export default function App() {
   const [legalSection, setLegalSection] = useState<'privacy' | 'terms' | 'contact' | null>(null);
 
   const [savedPlateIds, setSavedPlateIds] = useState<string[]>(() =>
-    readJsonStorage<string[]>(STORAGE_KEYS.savedPlates, ['angkor-dawn', 'apsara-gold'])
+    readJsonStorage<string[]>(STORAGE_KEYS.savedPlates, ['angkor-dawn', 'the-capitol'])
   );
   const [rsvpIds, setRsvpIds] = useState<string[]>(() =>
     readJsonStorage<string[]>(STORAGE_KEYS.rsvps, ['dc-solstice-salon'])
